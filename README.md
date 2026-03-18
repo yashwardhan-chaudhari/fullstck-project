@@ -2,6 +2,9 @@
 
 A complete full-stack application built across Lessons 3.4 – 3.9 of the Kalvium curriculum.
 
+
+Added feature update
+
 ## 🗂 Project Structure
 
 ```
